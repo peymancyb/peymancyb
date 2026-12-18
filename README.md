@@ -40,11 +40,3 @@ I’m a senior software engineer based in Germany. I build native Android apps i
     </td>
   </tr>
 </table>
-
-## Audio synchronisation in RoomTone
-
-Each phone has its own audio clock. Even when several devices start playing a track at the same moment, their playback positions can gradually drift apart.
-
-In early versions of RoomTone, a timing difference of more than 160 ms triggered a buffer reset. The reset discarded audio that had yet to play, causing a noticeable skip.
-
-I replaced the reset with a gradual correction. Each phone compares its playback position with the host’s timeline and adjusts its playback rate by up to 5% in either direction. Playback continues uninterrupted, though the pitch shifts slightly during correction.
