@@ -1,6 +1,6 @@
 # Peyman Ghazvini
 
-I’m a senior software engineer based in Germany. I build native Android apps in Kotlin and develop web applications with TypeScript, React and Node.js.
+I’m a senior software engineer based in Germany with more than a decade of experience building mobile and web applications. Earlier in my career, I worked on a [React Native integration for Tap’s Android payment SDK](https://github.com/peymancyb/react-native-tap-company). I now build native Android apps in Kotlin and develop web applications and backend services with TypeScript, React and Node.js. I also design and maintain my own software, including a multiroom audio app and two games that I took from prototype to release on Google Play.
 
 [LinkedIn](https://www.linkedin.com/in/peyman-ghazvini) · [YouTube](https://www.youtube.com/@peymanghazvini8799) · [Email me](mailto:paymanghazvini@yahoo.com) in English or Armenian
 
